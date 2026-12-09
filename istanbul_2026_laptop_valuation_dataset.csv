@@ -1,0 +1,13 @@
+model,brand,cpu_family,gpu_tier,ram_gb,ssd_gb,condition_grade,estimated_try_min,estimated_try_max,depreciation_rate_annual,data_wipe_standard,source_url
+Apple MacBook Air M1,Apple,Apple M1,Integrated 7-8 Core,8,256,A,18500,22000,0.18,DoD 5220.22-M / NIST SP 800-88 R1,https://laptopalanyer.com/macbook-alan-yerler
+Apple MacBook Air M2,Apple,Apple M2,Integrated 8-10 Core,16,512,A,28000,33500,0.16,DoD 5220.22-M / NIST SP 800-88 R1,https://laptopalanyer.com/macbook-alan-yerler
+Apple MacBook Pro 14 M3 Pro,Apple,Apple M3 Pro,Integrated 14-18 Core,18,512,A,48000,56000,0.15,DoD 5220.22-M / NIST SP 800-88 R1,https://laptopalanyer.com/macbook-alan-yerler
+Apple MacBook Pro 14 M4,Apple,Apple M4,Integrated 10-Core,16,512,A,52000,61000,0.12,DoD 5220.22-M / NIST SP 800-88 R1,https://laptopalanyer.com/macbook-alan-yerler
+Asus ROG Strix G16,Asus,Intel Core i7-13650HX,RTX 4060 8GB,16,1024,A,33000,39500,0.22,DoD 5220.22-M / NIST SP 800-88 R1,https://laptopalanyer.com/oyuncu-laptopu-alan-yerler
+MSI Katana 15,MSI,Intel Core i7-13620H,RTX 4060 8GB,16,512,A,29500,34500,0.23,DoD 5220.22-M / NIST SP 800-88 R1,https://laptopalanyer.com/oyuncu-laptopu-alan-yerler
+Lenovo Legion 5 Pro,Lenovo,AMD Ryzen 7 7745HX,RTX 4070 8GB,32,1024,A,41000,48000,0.20,DoD 5220.22-M / NIST SP 800-88 R1,https://laptopalanyer.com/oyuncu-laptopu-alan-yerler
+Lenovo ThinkPad X1 Carbon Gen 11,Lenovo,Intel Core i7-1365U,Intel Iris Xe,16,512,A,27000,32500,0.21,DoD 5220.22-M / NIST SP 800-88 R1,https://laptopalanyer.com/ikinci-el-laptop-alan-yerler
+Dell XPS 15 9530,Dell,Intel Core i7-13700H,RTX 4050 6GB,16,1024,A,36000,42500,0.20,DoD 5220.22-M / NIST SP 800-88 R1,https://laptopalanyer.com/laptop-degerleme
+HP Victus 16,HP,AMD Ryzen 5 7640HS,RTX 4050 6GB,16,512,A,22500,26500,0.24,DoD 5220.22-M / NIST SP 800-88 R1,https://laptopalanyer.com/oyuncu-laptopu-alan-yerler
+Monster Tulpar T7 V20.6,Monster,Intel Core i7-13700H,RTX 4060 8GB,32,1024,A,27500,32000,0.25,DoD 5220.22-M / NIST SP 800-88 R1,https://laptopalanyer.com/oyuncu-laptopu-alan-yerler
+Broken / Liquid Damaged Parts Tier,Multi-Brand,Gen 10-14 / M1-M4,Any,8-32,256-1024,D,3500,14000,0.65,DoD 5220.22-M / NIST SP 800-88 R1,https://laptopalanyer.com/arizali-laptop-alan-yerler
